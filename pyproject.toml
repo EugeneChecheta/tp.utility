@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tp-shortcuts"
+version = "1.0.0"
+description = "Cross-platform named directory shortcuts"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
+classifiers = ["Environment :: Console", "Operating System :: OS Independent"]
+
+[project.scripts]
+tp-cli = "tp.cli:main"
+
+[tool.setuptools]
+packages = ["tp"]
